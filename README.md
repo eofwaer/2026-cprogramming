@@ -441,7 +441,7 @@ Windows 헤더 파일의 SIZE 자료형과 충돌하였다.
 | [bingo.c](bingo.c) | 빙고 게임의 핵심 기능 구현 |
 | [bingo.h](bingo.h) | 상수 정의 및 함수 선언 |
 | [CMakeLists.txt](CMakeLists.txt) | 프로그램 빌드 설정 |
-| [images](images/) | 프로그램 실행 화면 |
+| [Images](Images/) | 프로그램 실행 화면 |
 
 ### 컴파일 방법
 
